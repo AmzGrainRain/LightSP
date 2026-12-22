@@ -20,7 +20,7 @@
     "@vitejs/plugin-vue": "^6.0.9",
     "npm-check-updates": "^23.1.0",
     "tailwindcss": "^4.3.2",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.3.0",
     "vue-tsc": "^3.3.11"
   }
